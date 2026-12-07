@@ -609,7 +609,7 @@ All SVGs use OCHA blue `#009edb`. To change colour, apply a CSS filter or edit t
 
 ## License
 
-The OCHA Humanitarian Icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt them with appropriate credit to OCHA.
+The Humanitarian Icons are in the public domain ([CC0 1.0](LICENSE)). You are free to copy, modify and distribute them without permission. While attribution is not required, we appreciate credit to OCHA where possible. If you use the icons, we kindly ask you to notify us at [ochavisual@un.org](mailto:ochavisual@un.org) and share a link to your webpage or publication for our records.
 
 ---
 
